@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Burgers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="sobre.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="cont2.css">
+
+
+    <script defer src="./index.js"></script>
+
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  
+    <link defer rel="stylesheet" href="homett.css">
+    <script defer src="homett.js"></script>
+
+
+   
+
+    
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin=""></script>
+    
+
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+          <a href="">
+            <img class="logo" src="./imagem/cast-iot.png" alt="logo"
+          /></a>
+        </div>
+       
+        <div class="menu">
+          <div class="menulinks" id="menulinks">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      
+    
+            <div class="burger-wrapper" id="navicon">
+                
+                <label class="burger-3">
+                    <input type="checkbox">
+                    <svg viewBox="0 0 32 32">
+                      <path class="line line-top-bottom" d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22"></path>
+                      <path class="line" d="M7 16 27 16"></path>
+                    </svg>
+                </label>
+            </div>
+          
+      </nav>
+      
+      <section class="home">
+        <div id="map"></div>
+
+         <div id="customPopup">
+           <button class="close-btn" onclick="closePopup()">✖</button>
+           <div class="widget-header">
+             <button onclick="toggleDataset()" id="toggleBtn">Mostrar Ruído (dB)</button>
+           </div>
+           <canvas id="chart"></canvas>
+         </div>
+      </section>
+  
+      <section class="custom-section">
+        <div class="text-area">
+          <span class="title">
+            Your Vision, Our Mission
+          </span>
+        
+          <span class="subtitle">
+            We are a top notch placeholder text dedicated to make your vision
+          </span>
+        
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vel justo id nunc fermentum tincidunt.</p>
+          
+          <p>Phasellus ac metus non sem pretium gravida. Vivamus tincidunt elit vitae est ultricies lacinia.</p>
+        
+         
+          <button class="button-nn">Mais+</button>
+        
+          
+          <h2 class="text-subheading">Why Choose</h2>
+        
+          <p>Curabitur at lacus nec neque efficitur efficitur sit amet non erat. Suspendisse potenti.</p>
+        
+          
+          <button class="button-nn">Mais+</button>
+        </div>
+        
+    
+        <div class="image-area">
+          <div class="svg-background"></div>
+          <img src="./imagem/cristo-015.jpg" class="img-main" alt="Main image">
+          <img src="./imagem/maria-smoke-1200.800.jpg" class="img-overlay" alt="Overlay image">
+        </div>
+      </section>
+
+      <section class="cont-us">
+        <div class="container-cont-us">
+            <div class="left-section">
+                <h1>CONTACT US</h1>
+            </div>
+            <div class="right-section">
+                <h2>Let's Get Started</h2>
+                <p>Contact us to start your next project!</p>
+                
+                <form>
+                    <input type="text" placeholder="Nome" required>
+                    <input type="email" placeholder="E-mail" required>
+                    <textarea placeholder="Tell us about your project..." required></textarea>
+                    <div class="button-container">
+                        <img src="./imagem/bttv-rolling-cat.gif" alt="Ícone" class="button-icon">
+                        <button class="button1" type="submit">SEND</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+
+      <footer>
+        <div class="background">
+          <svg
+            version="1.1"
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            x="0px"
+            y="0px"
+            width="100%"
+            height="100%"
+            viewBox="0 0 1600 900"
+          >
+            <defs>
+              <path
+                id="wave"
+                fill="rgb(255,255,0, 0.6)"
+                d="M-363.852,502.589c0,0,236.988-41.997,505.475,0
+        s371.981,38.998,575.971,0s293.985-39.278,505.474,5.859s493.475,48.368,716.963-4.995v560.106H-363.852V502.589z"
+              />
+            </defs>
+            <g>
+              <use xlink:href="#wave" opacity=".4">
+                <animateTransform
+                  attributeName="transform"
+                  attributeType="XML"
+                  type="translate"
+                  dur="8s"
+                  calcMode="spline"
+                  values="270 230; -334 180; 270 230"
+                  keyTimes="0; .5; 1"
+                  keySplines="0.42, 0, 0.58, 1.0;0.42, 0, 0.58, 1.0"
+                  repeatCount="indefinite"
+                />
+              </use>
+              <use xlink:href="#wave" opacity=".6">
+                <animateTransform
+                  attributeName="transform"
+                  attributeType="XML"
+                  type="translate"
+                  dur="6s"
+                  calcMode="spline"
+                  values="-270 230;243 220;-270 230"
+                  keyTimes="0; .6; 1"
+                  keySplines="0.42, 0, 0.58, 1.0;0.42, 0, 0.58, 1.0"
+                  repeatCount="indefinite"
+                />
+              </use>
+              <use xlink:href="#wave" opacty=".9">
+                <animateTransform
+                  attributeName="transform"
+                  attributeType="XML"
+                  type="translate"
+                  dur="4s"
+                  calcMode="spline"
+                  values="0 230;-140 200;0 230"
+                  keyTimes="0; .4; 1"
+                  keySplines="0.42, 0, 0.58, 1.0;0.42, 0, 0.58, 1.0"
+                  repeatCount="indefinite"
+                />
+              </use>
+            </g>
+          </svg>
+        </div>
+        <div class="footer_wrapper">
+          <ul class="socials">
+            <li><a class="fa-brands fa-x-twitter"></a></li>
+            <li><a class="fa-brands fa-github"></a></li>
+            <li><a class="fa-brands fa-linkedin"></a></li>
+          </ul>
+          <div class="image-container">
+            <a href="">
+            <img src="./imagem/Sem título.png" alt="Descrição da imagem" class="footer-image">
+          </a>
+          </div>
+
+          <ul class="links">
+            <li><a>Home</a></li>
+            <li><a>About</a></li>
+            <li><a>Contact</a></li>
+            
+          </ul>
+         <div> <p class="legal">© 2024 All rights reserved | Castanhal-PA</p></div>
+        </div>
+      </footer>
+
+
+       <script>
+        const navBar = document.querySelector(".navbar");
+let prevScrollPos = window.scrollY;
+
+window.addEventListener("scroll", function () {
+  let currScrollPos = window.scrollY;
+
+  if (currScrollPos > prevScrollPos) {
+    navBar.style.transform = `translateY(-105%)`;
+  } else {
+    navBar.style.transform = `translateY(0%)`;
+  }
+
+  prevScrollPos = currScrollPos;
+});
+       </script>
+  
+</body>
+
+</html>
