@@ -1,0 +1,82 @@
+:root {
+  --background: #070707;
+  --background-widget: #181818;
+  --primar: #3da06e;
+}
+
+#map {
+  height: 500px;
+  width: 100%;
+}
+
+#customPopup {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 420px;
+  height: 20rem;
+  background-color: var(--background-widget);
+  padding: 1rem;
+  border-radius: 1rem;
+  z-index: 998;
+  display: none;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+  color: #fff;
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.leaflet-bottom {
+  z-index: 998 !important;
+}
+.leaflet-top,
+.leaflet-bottom {
+  z-index: 998 !important;
+}
+.widget-header {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+.homett {
+  min-height: 100vh;
+  padding: 10rem 2% 2rem;
+}
+
+canvas {
+  flex: 1;
+  height: 190px !important;
+}
+
+#toggleBtn {
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: var(--primar);
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.95rem;
+  transition: opacity 0.2s;
+}
+
+#toggleBtn:hover {
+  opacity: 0.85;
+}
+
+.close-btn {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.8rem;
+  background: none;
+  color: var(--primar);
+  font-size: 1.2rem;
+  border: none;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  opacity: 0.85;
+}

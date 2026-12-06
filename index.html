@@ -1,37 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
-    <title>Burgers</title>
+    <title data-i18n="meta.title">Página - IOT</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="style2.css">
-    <link rel="stylesheet" href="sobre.css">
-    <link rel="stylesheet" href="footer.css">
-    <link rel="stylesheet" href="cont2.css">
-
-
-    <script defer src="./index.js"></script>
-
-
-    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
-    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
-  
+    <link rel="stylesheet" href="./src/css/style.css">
+    <link rel="stylesheet" href="./src/css/sobre.css">
+    <link rel="stylesheet" href="./src/css/footer.css">
+    <link rel="stylesheet" href="./src/css/cont2.css">
+    <link rel="icon" type="image/png" href="./src/icon.png" />
+    <script defer src="./src/js/index.js"></script>
     <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   
-    <link defer rel="stylesheet" href="homett.css">
-    <script defer src="homett.js"></script>
-
-
-   
-
-    
-
+    <link defer rel="stylesheet" href="./src/css/homett.css">
+    <script defer src="./src/js/homett.js"></script>
+    <script defer src="./src/js/i18n.js"></script>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
@@ -45,28 +33,41 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
      crossorigin=""></script>
-    
-
-
+    <link rel="stylesheet" href="./src/css/responsive.css">
 </head>
-
 <body>
     <nav class="navbar">
         <div class="logo">
           <a href="">
-            <img class="logo" src="./imagem/cast-iot.png" alt="logo"
+            <img class="logo" src="./src/img/cast-iot.png" alt="logo"
           /></a>
         </div>
        
         <div class="menu">
           <div class="menulinks" id="menulinks">
-            <a href="#">Home</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
+            <a href="#" data-i18n="nav.home">Início</a>
+            <a href="#" data-i18n="nav.about">Sobre</a>
+            <a href="#" data-i18n="nav.contact">Contato</a>
           </div>
         </div>
       
     
+            <div class="lang-switcher" id="langSwitcher">
+                <button type="button" class="lang-toggle" id="langToggle" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu" aria-label="Idioma" data-i18n-aria-label="lang.label">
+                    <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                    <span class="lang-current" id="langCurrent">PT-BR</span>
+                    <i class="fa-solid fa-chevron-down lang-caret" aria-hidden="true"></i>
+                </button>
+                <div class="lang-menu" id="langMenu" role="menu" hidden>
+                    <button type="button" role="menuitemradio" aria-checked="true" data-lang="pt-BR">
+                        <span class="lang-code">PT-BR</span><span class="lang-name">Português (Brasil)</span>
+                    </button>
+                    <button type="button" role="menuitemradio" aria-checked="false" data-lang="en-US">
+                        <span class="lang-code">EN-US</span><span class="lang-name">English (US)</span>
+                    </button>
+                </div>
+            </div>
+
             <div class="burger-wrapper" id="navicon">
                 
                 <label class="burger-3">
@@ -84,7 +85,7 @@
         <div id="map"></div>
 
          <div id="customPopup">
-           <button class="close-btn" onclick="closePopup()">✖</button>
+           <button class="close-btn" onclick="closePopup()" aria-label="Fechar" data-i18n-aria-label="map.close">✖</button>
            <div class="widget-header">
              <button onclick="toggleDataset()" id="toggleBtn">Mostrar Ruído (dB)</button>
            </div>
@@ -94,12 +95,12 @@
   
       <section class="custom-section">
         <div class="text-area">
-          <span class="title">
-            Your Vision, Our Mission
+          <span class="title" data-i18n="about.title">
+            Sua Visão, Nossa Missão
           </span>
         
-          <span class="subtitle">
-            We are a top notch placeholder text dedicated to make your vision
+          <span class="subtitle" data-i18n="about.subtitle">
+            Somos um texto de exemplo de primeira linha, dedicado a concretizar a sua visão
           </span>
         
           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vel justo id nunc fermentum tincidunt.</p>
@@ -107,41 +108,41 @@
           <p>Phasellus ac metus non sem pretium gravida. Vivamus tincidunt elit vitae est ultricies lacinia.</p>
         
          
-          <button class="button-nn">Mais+</button>
+          <button class="button-nn" data-i18n="common.more">Mais+</button>
         
           
-          <h2 class="text-subheading">Why Choose</h2>
+          <h2 class="text-subheading" data-i18n="about.why">Por que escolher</h2>
         
           <p>Curabitur at lacus nec neque efficitur efficitur sit amet non erat. Suspendisse potenti.</p>
         
           
-          <button class="button-nn">Mais+</button>
+          <button class="button-nn" data-i18n="common.more">Mais+</button>
         </div>
         
     
         <div class="image-area">
           <div class="svg-background"></div>
-          <img src="./imagem/cristo-015.jpg" class="img-main" alt="Main image">
-          <img src="./imagem/maria-smoke-1200.800.jpg" class="img-overlay" alt="Overlay image">
+          <img src="./src/img/cristo-015.jpg" class="img-main" alt="Imagem principal" data-i18n-alt="about.imgMain">
+          <img src="./src/img/maria-smoke-1200.800.jpg" class="img-overlay" alt="Imagem sobreposta" data-i18n-alt="about.imgOverlay">
         </div>
       </section>
 
       <section class="cont-us">
         <div class="container-cont-us">
             <div class="left-section">
-                <h1>CONTACT US</h1>
+                <h1 data-i18n="contact.title">FALE CONOSCO</h1>
             </div>
             <div class="right-section">
-                <h2>Let's Get Started</h2>
-                <p>Contact us to start your next project!</p>
+                <h2 data-i18n="contact.heading">Vamos começar</h2>
+                <p data-i18n="contact.text">Entre em contato para começar o seu próximo projeto!</p>
                 
                 <form>
-                    <input type="text" placeholder="Nome" required>
-                    <input type="email" placeholder="E-mail" required>
-                    <textarea placeholder="Tell us about your project..." required></textarea>
+                    <input type="text" name="name" autocomplete="name" placeholder="Nome" data-i18n-placeholder="contact.name" required>
+                    <input type="email" name="email" autocomplete="email" placeholder="E-mail" data-i18n-placeholder="contact.email" required>
+                    <textarea name="message" placeholder="Conte-nos sobre o seu projeto..." data-i18n-placeholder="contact.message" required></textarea>
                     <div class="button-container">
-                        <img src="./imagem/bttv-rolling-cat.gif" alt="Ícone" class="button-icon">
-                        <button class="button1" type="submit">SEND</button>
+                        <img src="./src/img/bttv-rolling-cat.gif" alt="Ícone" data-i18n-alt="contact.icon" class="button-icon">
+                        <button class="button1" type="submit" data-i18n="contact.send">ENVIAR</button>
                     </div>
                 </form>
             </div>
@@ -215,23 +216,23 @@
         </div>
         <div class="footer_wrapper">
           <ul class="socials">
-            <li><a class="fa-brands fa-x-twitter"></a></li>
-            <li><a class="fa-brands fa-github"></a></li>
-            <li><a class="fa-brands fa-linkedin"></a></li>
+            <li><a class="fa-brands fa-x-twitter" aria-label="X (Twitter)"></a></li>
+            <li><a class="fa-brands fa-github" aria-label="GitHub"></a></li>
+            <li><a class="fa-brands fa-linkedin" aria-label="LinkedIn"></a></li>
           </ul>
           <div class="image-container">
             <a href="">
-            <img src="./imagem/Sem título.png" alt="Descrição da imagem" class="footer-image">
+            <img src="./src/img/Sem título.png" alt="Descrição da imagem" data-i18n-alt="footer.imgAlt" class="footer-image">
           </a>
           </div>
 
           <ul class="links">
-            <li><a>Home</a></li>
-            <li><a>About</a></li>
-            <li><a>Contact</a></li>
+            <li><a data-i18n="nav.home">Início</a></li>
+            <li><a data-i18n="nav.about">Sobre</a></li>
+            <li><a data-i18n="nav.contact">Contato</a></li>
             
           </ul>
-         <div> <p class="legal">© 2024 All rights reserved | Castanhal-PA</p></div>
+         <div> <p class="legal" data-i18n="footer.legal">© 2024 Todos os direitos reservados | Castanhal-PA</p></div>
         </div>
       </footer>
 
