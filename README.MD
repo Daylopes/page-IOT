@@ -12,7 +12,7 @@
 
 # 🌍 Page-IOT
 
-### Sistema de Monitoramento de Dióxido de Carbono (CO₂) e Ruído (dB) via IoT
+### Sistema de Monitoramento de Dióxido de Carbono (CO) e Ruído (dB) via IoT
 
 *Trabalho de Conclusão de Curso — Engenharia da Computação com ênfase em Sistemas Eletrônicos Embarcados*
 **Universidade Federal do Pará (UFPA)**
@@ -59,12 +59,12 @@
 
 Este repositório contém a **página web** do Trabalho de Conclusão de Curso (TCC) de Engenharia da Computação, com ênfase em Sistemas Eletrônicos Embarcados, da **Universidade Federal do Pará (UFPA)**.
 
-O projeto consiste em um **sistema de monitoramento de dióxido de carbono (CO₂) e nível de ruído (decibéis)**, que utiliza **IoT, sensores e uma aplicação web** para disponibilizar à população dados sobre a qualidade do ar e o som ambiente da sua cidade.
+O projeto consiste em um **sistema de monitoramento de dióxido de carbono (CO) e nível de ruído (decibéis)**, que utiliza **IoT, sensores e uma aplicação web** para disponibilizar à população dados sobre a qualidade do ar e o som ambiente da sua cidade.
 
 ## 🎯 Objetivos
 
 - Oferecer uma **solução economicamente acessível** para o monitoramento ambiental.
-- Facilitar o acesso da população a **dados sobre o ar que respira** (concentração de CO₂).
+- Facilitar o acesso da população a **dados sobre o ar que respira** (concentração de CO).
 - Disponibilizar informações sobre o **ruído ambiente** (dB) das cidades.
 - Integrar **sensores, sistemas embarcados e web** em uma única plataforma via IoT.
 
@@ -81,7 +81,7 @@ O projeto consiste em um **sistema de monitoramento de dióxido de carbono (CO�
 ```text
 ┌──────────────┐     ┌────────────────┐     ┌────────────────┐     ┌──────────────┐
 │   Sensores   │ ──▶ │  Microcontro-  │ ──▶ │  Nuvem / API   │ ──▶ │  Site Web    │
-│ CO₂  |  dB   │     │  lador (IoT)   │     │  (Wi-Fi/HTTP)  │     │ (page-IOT)   │
+│ CO  |  dB   │     │  lador (IoT)   │     │  (Wi-Fi/HTTP)  │     │ (page-IOT)   │
 └──────────────┘     └────────────────┘     └────────────────┘     └──────────────┘
 ```
 
@@ -92,7 +92,7 @@ O projeto consiste em um **sistema de monitoramento de dióxido de carbono (CO�
 | Camada          | Tecnologias                          |
 | --------------- | ------------------------------------ |
 | Frontend        | HTML5, CSS3, JavaScript              |
-| Embarcado / IoT | Microcontrolador, sensores de CO₂ e som |
+| Embarcado / IoT | Microcontrolador, sensores de CO e som |
 | Comunicação     | Wi-Fi / HTTP                         |
 | Testes          | Jest, Codecov                        |
 | CI/CD           | GitHub Actions                       |
@@ -196,7 +196,7 @@ jobs:
 - [x] Estrutura inicial da página web
 - [x] Página "Sobre" do projeto
 - [ ] Integração com API de dados dos sensores
-- [ ] Gráficos em tempo real de CO₂ e dB
+- [ ] Gráficos em tempo real de CO e dB
 - [ ] Mapa com pontos de monitoramento
 - [ ] Histórico e exportação de dados
 - [ ] Testes automatizados e cobertura de código
@@ -240,7 +240,7 @@ Desenvolvido como Trabalho de Conclusão de Curso — **UFPA** 🎓
 
 # 🌍 Page-IOT
 
-### Carbon Dioxide (CO₂) and Noise (dB) Monitoring System via IoT
+### Carbon Dioxide (CO) and Noise (dB) Monitoring System via IoT
 
 *Undergraduate Thesis — Computer Engineering with emphasis on Embedded Electronic Systems*
 **Federal University of Pará (UFPA)**
@@ -287,18 +287,18 @@ Desenvolvido como Trabalho de Conclusão de Curso — **UFPA** 🎓
 
 This repository contains the **web page** of the Undergraduate Thesis (TCC) in Computer Engineering, with emphasis on Embedded Electronic Systems, at the **Federal University of Pará (UFPA)**.
 
-The project is a **carbon dioxide (CO₂) and noise level (decibel) monitoring system** that uses **IoT, sensors, and a web application** to give the public access to data about the air quality and ambient sound of their city.
+The project is a **carbon dioxide (CO) and noise level (decibel) monitoring system** that uses **IoT, sensors, and a web application** to give the public access to data about the air quality and ambient sound of their city.
 
 ## 🎯 Goals
 
 - Provide an **economically accessible solution** for environmental monitoring.
-- Make it easier for the public to access **data about the air they breathe** (CO₂ concentration).
+- Make it easier for the public to access **data about the air they breathe** (CO concentration).
 - Provide information about the **ambient noise** (dB) of cities.
 - Integrate **sensors, embedded systems, and the web** into a single IoT platform.
 
 ## ✨ Features
 
-- 📊 Visualization of **CO₂ (ppm)** and **noise (dB)** data
+- 📊 Visualization of **CO (ppm)** and **noise (dB)** data
 - 🌐 Responsive and accessible web interface
 - 📡 Communication between the embedded device and the web via IoT
 - 📄 Institutional page about the project (**About**)
@@ -309,7 +309,7 @@ The project is a **carbon dioxide (CO₂) and noise level (decibel) monitoring s
 ```text
 ┌──────────────┐     ┌────────────────┐     ┌────────────────┐     ┌──────────────┐
 │   Sensors    │ ──▶ │  Microcontro-  │ ──▶ │  Cloud / API   │ ──▶ │  Website     │
-│ CO₂  |  dB   │     │  ller (IoT)    │     │  (Wi-Fi/HTTP)  │     │ (page-IOT)   │
+│ CO  |  dB   │     │  ller (IoT)    │     │  (Wi-Fi/HTTP)  │     │ (page-IOT)   │
 └──────────────┘     └────────────────┘     └────────────────┘     └──────────────┘
 ```
 
@@ -424,7 +424,7 @@ jobs:
 - [x] Initial web page structure
 - [x] Project "About" page
 - [ ] Integration with the sensor data API
-- [ ] Real-time CO₂ and dB charts
+- [ ] Real-time CO and dB charts
 - [ ] Map with monitoring points
 - [ ] Data history and export
 - [ ] Automated tests and code coverage
