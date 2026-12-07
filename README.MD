@@ -70,7 +70,7 @@ O projeto consiste em um **sistema de monitoramento de dióxido de carbono (CO) 
 
 ## ✨ Funcionalidades
 
-- 📊 Visualização de dados de **CO₂ (ppm)** e **ruído (dB)**
+- 📊 Visualização de dados de **CO (ppm)** e **ruído (dB)**
 - 🌐 Interface web responsiva e acessível
 - 📡 Comunicação entre dispositivo embarcado e web via IoT
 - 📄 Página institucional sobre o projeto (**Sobre**)
