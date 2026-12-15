@@ -164,6 +164,11 @@ section {
 }
 
 @media (max-width: 800px) {
+  .navbar {                     
+    padding: 0;   
+    padding: 15px 20px; 
+  }
+
   .burger-wrapper {
     display: block;
   }
